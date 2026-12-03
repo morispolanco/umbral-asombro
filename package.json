@@ -1,0 +1,16 @@
+{
+  "name": "el-umbral-del-asombro",
+  "version": "1.0.0",
+  "description": "Sitio web promocional full stack, registro de lectores y panel administrativo con analítica para la colección «El Umbral del Asombro» de Editorial Arjé.",
+  "private": true,
+  "scripts": {
+    "dev": "vercel dev",
+    "start": "vercel dev"
+  },
+  "dependencies": {
+    "pg": "^8.13.1"
+  },
+  "engines": {
+    "node": ">=18.x"
+  }
+}
